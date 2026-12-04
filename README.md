@@ -618,24 +618,6 @@ Contributions are welcome! Please feel free to:
 
 ---
 
-## ❓ FAQ
-
-**Q: How accurate is the model?**
-A: The Logistic Regression model achieves 99.2% accuracy on the test set.
-
-**Q: Can I use my own dataset?**
-A: Yes! Place your CSV in the `dataset/` folder with columns: `title`, `text`, `label`.
-
-**Q: What if the text is very long?**
-A: The API accepts up to 5000 characters. Longer texts are trimmed.
-
-**Q: How do I deploy this to production?**
-A: Use a production WSGI server like Gunicorn instead of Flask's development server.
-
-**Q: Can I use this for real-world fact-checking?**
-A: This is a demonstration model. For production use, combine with human fact-checkers.
-
----
 
 ## 📞 Support
 
@@ -646,19 +628,6 @@ For issues, questions, or suggestions:
 
 ---
 
-## 🎓 Educational Notes
-
-This project demonstrates:
-- ✅ Data preprocessing pipeline
-- ✅ Feature engineering (TF-IDF)
-- ✅ Machine learning model training
-- ✅ Model evaluation metrics
-- ✅ REST API design
-- ✅ Web application development
-- ✅ Model deployment
-- ✅ Best practices for code organization
-
----
 
 ## 📚 References
 
@@ -669,25 +638,3 @@ This project demonstrates:
 
 ---
 
-## ✅ Quick Start Checklist
-
-- [ ] Install Python 3.8+
-- [ ] Download dataset from Kaggle
-- [ ] Run `pip install -r requirements.txt`
-- [ ] Run `python train_model.py`
-- [ ] Run `python app.py`
-- [ ] Open http://localhost:5000
-- [ ] Test predictions
-- [ ] Check output plots in `outputs/` folder
-
----
-
-## 🎉 Congratulations!
-
-You now have a working Fake News Detection System. Happy detecting! 🔍
-
----
-
-**Last Updated:** 2026  
-**Version:** 1.0  
-**Python Version:** 3.8+
